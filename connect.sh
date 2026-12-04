@@ -5,7 +5,7 @@ if [ $LOGIN = $DBLOGIN ]
 then
   if [ $PASSWORD = $DBPASSWORD ]
     then
-      echo "Salutation " $PRENOM ". Bienvenue sur notre Super App."
+      echo "Salutation " $PRENOM ". Bienvenue sur Super App v2 !"
   else
     echo "Login et / ou Mot de Passe incorrect"
   fi
